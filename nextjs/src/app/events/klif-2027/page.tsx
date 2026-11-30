@@ -297,7 +297,7 @@ export default function cfPage() {
 				<div className="bg-light-brown/70">
 				<div className="lg:container lg:mx-auto px-8 py-14">
 					<div className="rounded-2xl border border-brown/10 bg-white/70 p-8 md:p-10 text-center flex flex-col gap-4 items-center">
-						<h2 className="font-rye text-2xl md:text-3xl text-dark-brown">See You At Kuala Lumpur Illustration Fair 2027</h2>
+						<h2 className="font-rye text-2xl md:text-3xl text-dark-brown">Hope to see you all at Kuala Lumpur Illustration Fair 2027</h2>
 						<p className="font-play text-brown/70 max-w-2xl">
 							All artworks shown on this page are planned for Kuala Lumpur Illustration Fair 2027.
 							Stock may vary by day, so come early for the full selection.

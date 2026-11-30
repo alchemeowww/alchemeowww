@@ -250,17 +250,27 @@ export default function cfPage() {
             <span className="font-rye text-brown text-sm tracking-widest whitespace-nowrap">MIST;Y FOREST 迷霧森林</span>
             <div className="flex-1 h-px bg-brown/15" />
           </div>
-          <p className="font-play text-brown/70 text-center max-w-4xl mx-auto leading-relaxed">
+          
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-5">
+            {mistyForestProducts.map((product) => (
+              <ProductCard key={product.name} product={product} />
+            ))}
+          </div>
+
+		  <p className="font-play text-brown/70 text-center max-w-4xl mx-auto leading-relaxed">
             MIST;Y FOREST is an interactive story universe about 3 main characters who enter the forest,
             meet along the journey, and experience different stories together. The first playable release is
             based on Hansel and Gretel (Candy House), with online interactable Alchemy and Trap cards that
             players draw from the game website to continue their run.
           </p>
 
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-5">
-            {mistyForestProducts.map((product) => (
-              <ProductCard key={product.name} product={product} />
-            ))}
+          <div className="flex justify-center">
+            <Link
+              href="/mist;y-forest"
+              className="inline-flex items-center gap-2 px-6 py-2.5 bg-[#4F321E] hover:bg-accent text-cream rounded-full font-play text-sm transition-colors"
+            >
+              Explore MIST;Y FOREST
+            </Link>
           </div>
         </div>
 

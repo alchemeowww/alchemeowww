@@ -4,7 +4,7 @@ import Image from 'next/image';
 import { useEffect, useRef, useState } from 'react';
 import styles from './BoothTour.module.css';
 
-const canvas = { width: 3000, height: 3000 };
+const canvas = { width: 1600, height: 1600 };
 const assetPath = '/images/events/klif-2027/booth-tour/images';
 const directions = {
   up: [0, 8],
@@ -16,25 +16,25 @@ const directions = {
 };
 
 const layers = [
-  ['01_Background.png', 'Booth background', 'fade'],
-  ['02_Side.png', 'Side panels', 'fade'],
-  ['03_Backdrop.png', 'Board game backdrop', 'fade'],
-  ['04_garland.png', 'Garland', 'drop'],
-  ['05Lamp.png', 'Hanging lights', 'drop'],
-  ['06_Logo.png', 'Logo', 'pop'],
-  ['07_bag1.png', 'Tote bag 1', 'right'],
-  ['08_bag2.png', 'Tote bag 2', 'right'],
-  ['09_bag3.png', 'Tote bag 3', 'right'],
-  ['10_print.png', 'A4 Art prints', 'left'],
-  ['11_table.png', 'Booth table', 'up'],
-  ['12_tablecloth.png', 'Tablecloth', 'up'],
-  ['13_banner.png', 'Booth Banner', 'left'],
-  ['14_rack1.png', 'NFC Wooden Card Holder', 'up'],
-  ['15_map.png', 'Board game map', 'up'],
-  ['16_board.png', 'NFC Keychain', 'up'],
-  ['17_rack2.png', 'Interactive Keychain', 'up'],
-  ['18_rack3.png', 'Stickers', 'up'],
-  ['19_gacha.png', 'Gacha stand', 'up'],
+  ['01_Background.webp', 'Booth background', 'fade'],
+  ['02_Side.webp', 'Side panels', 'fade'],
+  ['03_Backdrop.webp', 'Board game backdrop', 'fade'],
+  ['04_garland.webp', 'Garland', 'drop'],
+  ['05Lamp.webp', 'Hanging lights', 'drop'],
+  ['06_Logo.webp', 'Logo', 'pop'],
+  ['07_bag1.webp', 'Tote bag 1', 'right'],
+  ['08_bag2.webp', 'Tote bag 2', 'right'],
+  ['09_bag3.webp', 'Tote bag 3', 'right'],
+  ['10_print.webp', 'A4 Art prints', 'left'],
+  ['11_table.webp', 'Booth table', 'up'],
+  ['12_tablecloth.webp', 'Tablecloth', 'up'],
+  ['13_banner.webp', 'Booth Banner', 'left'],
+  ['14_rack1.webp', 'NFC Wooden Card Holder', 'up'],
+  ['15_map.webp', 'Board game map', 'up'],
+  ['16_board.webp', 'NFC Keychain', 'up'],
+  ['17_rack2.webp', 'Interactive Keychain', 'up'],
+  ['18_rack3.webp', 'Stickers', 'up'],
+  ['19_gacha.webp', 'Gacha stand', 'up'],
 ] as const satisfies readonly [
   file: string, title: string, direction: keyof typeof directions,
 ][];
@@ -128,7 +128,7 @@ export default function BoothTour() {
     <section aria-labelledby="booth-tour-title">
       <header className={`mx-auto flex max-w-3xl flex-col items-center text-center ${styles.introHeader}`}>
         <Image
-          src={`${assetPath}/c-klif.png`}
+          src={`${assetPath}/c-klif.webp`}
           alt="Kuala Lumpur Illustration Fair logo"
           width={1080}
           height={951}
@@ -175,12 +175,12 @@ export default function BoothTour() {
             {layers.map(([file]) => (
               <Image
                 key={file}
-                src={`${assetPath}/updated/${file}`}
+                src={`${assetPath}/optimized/${file}`}
                 alt=""
                 width={canvas.width}
                 height={canvas.height}
                 sizes="(max-width: 768px) 100vw, 100vh"
-                loading="eager"
+                loading="lazy"
                 draggable={false}
               />
             ))}

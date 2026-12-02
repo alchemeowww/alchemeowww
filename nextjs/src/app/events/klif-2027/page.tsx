@@ -41,7 +41,7 @@ const fanArtProducts: Product[] = [
 		],
 		images: [
 			{
-				src: '/images/events/af-plus/Fan Art/Digimon Standee.png',
+				src: '/images/events/af-plus/Fan Art/Digimon Standee.webp',
 				alt: 'Digimon Adventures standee artwork',
 			}
 		],
@@ -55,7 +55,7 @@ const originalCatArtProducts: Product[] = [
 			'Spinnable cat furball standee with a paper clip at the back, plus a magnetic feeling bubble you can swap based on your mood.',
 		images: [
 			{
-				src: '/images/events/af-plus/Le Meownogatari/Interactive standee.jpg',
+				src: '/images/events/af-plus/Le Meownogatari/Interactive standee.webp',
 				alt: 'Interactive cat standee close-up',
 			},
 		],
@@ -82,7 +82,7 @@ const originalCatArtProducts: Product[] = [
 		name: 'Stickers Sheet',
 		images: [
 			{
-				src: '/images/events/af-plus/Le Meownogatari/Sticker Sheet Cat in Box.jpeg',
+				src: '/images/events/af-plus/Le Meownogatari/Sticker Sheet Cat in Box.webp',
 				alt: 'Cat in box sticker sheet',
 			},
 			// {
@@ -104,11 +104,11 @@ const mistyForestProducts: Product[] = [
 			'The first ready game follows Hansel and Gretel (Candy House). It plays like snake and ladder: roll dice, move through steps, and trigger online Alchemy and Trap Card interactions on the game website.',
 		images: [
 			{
-				src: '/images/events/af-plus/MIST_Y FOREST/Boardgame 2.jpg',
+				src: '/images/events/af-plus/MIST_Y FOREST/Boardgame 2.webp',
 				alt: 'MIST;Y FOREST board game preview 2',
 			},
 			{
-				src: '/images/events/af-plus/MIST_Y FOREST/Boardgame 3.jpg',
+				src: '/images/events/af-plus/MIST_Y FOREST/Boardgame 3.webp',
 				alt: 'MIST;Y FOREST board game preview 3',
 			},
 		],
@@ -119,7 +119,7 @@ const mistyForestProducts: Product[] = [
 			'A new story art book version is planned around the same Hansel and Gretel fairy-tale universe, retold with original MIST;Y FOREST characters and a fresh storyline.',
 		images: [
 			{
-				src: '/images/events/af-plus/MIST_Y FOREST/MIST_Y FOREST.jpg',
+				src: '/images/events/af-plus/MIST_Y FOREST/MIST_Y FOREST.webp',
 				alt: 'MIST;Y FOREST story world visual',
 			},
 		],
@@ -145,7 +145,7 @@ const mistyForestProducts: Product[] = [
 			'Layered wooden cardholder with NFC light feature. You can keep a transport card inside and tap at station gates while enjoying the light effect.',
 		images: [
 			{
-				src: '/images/events/af-plus/MIST_Y FOREST/Wooden Cardholder with light.jpg',
+				src: '/images/events/af-plus/MIST_Y FOREST/Wooden Cardholder with light.webp',
 				alt: 'Real wooden cardholder with light photo',
 			},
 		],

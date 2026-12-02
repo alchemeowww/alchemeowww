@@ -2,6 +2,7 @@ import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import Image from 'next/image';
 import Link from 'next/link';
+import BoothTour from './BoothTour';
 
 type Product = {
 	name: string;
@@ -197,49 +198,9 @@ export default function cfPage() {
 			<Header activePage="events" />
 
 			<div className="flex flex-col bg-cream mt-14">
-				<div className="relative overflow-hidden bg-light-brown">
-					<div className="lg:container lg:mx-auto px-8 py-16 flex flex-col gap-8">
-
-						<div className="grid md:grid-cols-2 gap-8 items-center">
-							<div className="flex flex-col gap-4">
-								<h1 className="font-rye text-4xl md:text-5xl text-dark-brown leading-tight">
-									Kuala Lumpur Illustration Fair 2027 Plan
-								</h1>
-
-								<div className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2">
-									<div className="rounded-xl border border-brown/15 bg-white/60 px-4 py-3">
-										<p className="font-play text-xs uppercase tracking-widest text-brown/50">Date</p>
-										<p className="font-rye text-dark-brown text-lg">30 April to 2 May 2027</p>
-									</div>
-									<div className="rounded-xl border border-brown/15 bg-white/60 px-4 py-3">
-										<p className="font-play text-xs uppercase tracking-widest text-brown/50">Venue</p>
-										<p className="font-rye text-dark-brown text-lg">GMBB / LaLaport Bukit Bintang<br/>Kuala Lumpur</p>
-									</div>
-								</div>
-
-								<div className="flex flex-wrap gap-3 pt-2">
-									<Link
-										href="/events"
-										className="inline-flex items-center gap-2 px-6 py-2.5 border border-brown/30 hover:bg-brown/10 text-brown rounded-full font-play text-sm transition-colors"
-									>
-										← All Events
-									</Link>
-								</div>
-							</div>
-
-							<div className="rounded-2xl overflow-hidden border border-brown/10 shadow-lg bg-white/70">
-								<div className="relative aspect-4/3">
-									<Image
-										src="/images/events/klif-2027/KLIF-Plan.png"
-										alt="mist;y forest image preview"
-										fill
-										sizes="(max-width: 768px) 100vw, 50vw"
-										className="object-contain object-center"
-										priority
-									/>
-								</div>
-							</div>
-						</div>
+				<div className="bg-light-brown">
+					<div className="lg:container lg:mx-auto px-8 py-8 flex flex-col gap-8">
+						<BoothTour />
 					</div>
 				</div>
 

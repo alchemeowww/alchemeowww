@@ -227,14 +227,14 @@ export default function cfPage() {
 								</div>
 							</div>
 
-							<div className="rounded-2xl overflow-hidden border border-brown/10 shadow-lg bg-white/60">
+							<div className="rounded-2xl overflow-hidden border border-brown/10 shadow-lg bg-white/70">
 								<div className="relative aspect-4/3">
 									<Image
-										src="/images/events/af-plus/MIST_Y FOREST/MIST_Y FOREST.jpg"
+										src="/images/events/klif-2027/KLIF-Plan.png"
 										alt="mist;y forest image preview"
 										fill
 										sizes="(max-width: 768px) 100vw, 50vw"
-										className="object-cover"
+										className="object-contain object-center"
 										priority
 									/>
 								</div>
